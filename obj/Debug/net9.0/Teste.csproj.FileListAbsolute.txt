@@ -1,0 +1,14 @@
+D:\Dev\Microsoft VS Code\Teste\bin\Debug\net9.0\Teste.exe
+D:\Dev\Microsoft VS Code\Teste\bin\Debug\net9.0\Teste.deps.json
+D:\Dev\Microsoft VS Code\Teste\bin\Debug\net9.0\Teste.runtimeconfig.json
+D:\Dev\Microsoft VS Code\Teste\bin\Debug\net9.0\Teste.dll
+D:\Dev\Microsoft VS Code\Teste\bin\Debug\net9.0\Teste.pdb
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.AssemblyInfoInputs.cache
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.AssemblyInfo.cs
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.csproj.CoreCompileInputs.cache
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.dll
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\refint\Teste.dll
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.pdb
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\Teste.genruntimeconfig.cache
+D:\Dev\Microsoft VS Code\Teste\obj\Debug\net9.0\ref\Teste.dll
